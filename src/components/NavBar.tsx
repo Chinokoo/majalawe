@@ -29,7 +29,7 @@ const NavBar = () => {
   return (
     <>
       <div className="">
-        <div className="flex justify-between items-center bg-black-color backdrop-filter backdrop-blur-sm p-small w-full h-min">
+        <div className="flex justify-between items-center bg-gray-700 backdrop-filter backdrop-blur-sm p-small w-full h-min">
           {/* logo */}
           <Link to="/" className="py-2 size-12 md:size-15 hover:scale-110">
             <img
@@ -92,15 +92,10 @@ const NavBar = () => {
               onClick={() => setIsOpen(!isOpen)}
               className="lg:hidden w-9 h-9"
             >
-              <div
-                className={`bg-white-color my-1.5 w-5 h-0.5 ${
-                  isOpen && "rotate-[45deg]  absolute top-3.9 md:top-7"
-                }`}
-              />
-              <div
-                className={`bg-white-color my-1.5 w-5 h-0.5 ${
-                  isOpen && "rotate-[-45deg]  "
-                }`}
+              <img
+                src="/navbar/menu.png"
+                alt="menu"
+                className="size-5 md:size-6 lg:size-7 hover:scale-110"
               />
             </button>
           </div>
@@ -110,7 +105,7 @@ const NavBar = () => {
       {isOpen && (
         <div
           ref={mobileNavRef}
-          className="top-12 right-0 z-50 fixed flex flex-col gap-5 bg-gold-color/30 backdrop-filter backdrop-blur-sm p-small w-1/2 text-white-color"
+          className="top-12 right-0 z-50 fixed flex flex-col gap-5 bg-gray-700/30 backdrop-filter backdrop-blur-sm p-small w-1/2 text-white-color"
         >
           <Link
             to="/"

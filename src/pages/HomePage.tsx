@@ -1,9 +1,10 @@
 import React from "react";
+import Hero from "../components/home/Hero";
 
 const HomePage = () => {
   return (
-    <div className="w-full h-dvh">
-      <img src="/home/home-hero.webp" alt="hero" />
+    <div className="w-full min-h-dvh">
+      <Hero />
     </div>
   );
 };
