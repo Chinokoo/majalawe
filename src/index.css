@@ -5,3 +5,49 @@
   font-family: "Montserrat", sans-serif;
   font-weight: 500;
 }
+
+@theme {
+  --color-black-color: #323330;
+  --color-white-color: #f8f7f7;
+  --color-gold-color: #e2a413;
+  --color-light-gold-color: #cbaa62;
+  --color-brown-color: #5b4807;
+  --color-middle-gold-color: #e2a413;
+}
+
+@layer utilities {
+  .p-small {
+    @apply text-[20px];
+  }
+
+  .p-medium {
+    @apply text-[23px]/40;
+  }
+  .p-large {
+    @apply text-[25px]/50;
+  }
+}
+
+h1 {
+  font-size: 120px;
+  font-weight: bold;
+}
+
+h2 {
+  font-size: 96px;
+  font-weight: bold;
+}
+
+h3 {
+  font-size: 76px;
+  font-weight: bold;
+}
+
+h4 {
+  font-size: 60px;
+  font-weight: bold;
+}
+
+p {
+  font-size: 60px;
+}
