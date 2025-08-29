@@ -31,7 +31,7 @@ const NavBar = () => {
       <div className="">
         <div className="flex justify-between items-center bg-gray-700 backdrop-filter backdrop-blur-sm p-small w-full h-min">
           {/* logo */}
-          <Link to="/" className="py-2 size-12 md:size-15 hover:scale-110">
+          <Link to="/" className="py-2 pl-2 size-12 md:size-15">
             <img
               src="/navbar/logo.webp"
               alt="logo"
