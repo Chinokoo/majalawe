@@ -4,7 +4,7 @@ import { Link } from "react-router-dom";
 
 const Services = () => {
   return (
-    <div className="flex flex-col justify-center items-center my-5 w-full min-h-dvh">
+    <div className="flex flex-col justify-center items-center my-5 w-full h-min">
       {/* title */}
       <h2 className="bg-gold-color mb-5 px-8 py-2 font-bold text-white-color text-4xl sm:text-5xl md:text-6xl lg:text-7xl text-center">
         Services

@@ -52,7 +52,8 @@ const testimonials: Testimonial[] = [
     image: "/home/person-2.webp",
     work: "Director at MBiz",
     description:
-      "Their team demonstrated exceptional craftsmanship, attention to detail, and a genuine commitment to delivering quality.",
+      "Their team demonstrated exceptional craftsmanship, attention to detail.",
+    // , and a genuine commitment to delivering quality
   },
 ];
 export { servicesHome, testimonials };

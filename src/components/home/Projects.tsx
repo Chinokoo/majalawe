@@ -3,7 +3,7 @@ import { Link } from "react-router-dom";
 
 const Projects = () => {
   return (
-    <div className="flex flex-col justify-center items-center bg-black-color mb-5 py-5 w-full min-h-screen">
+    <div className="flex flex-col justify-center items-center bg-black-color mb-5 py-5 w-full h-min">
       <h2 className="bg-gold-color my-5 md:my-10 px-8 py-2 w-min font-bold text-white-color text-4xl sm:text-5xl md:text-6xl lg:text-7xl text-center">
         Projects
       </h2>

@@ -3,6 +3,7 @@ import Hero from "../components/home/Hero";
 import Services from "../components/home/Services";
 import Projects from "../components/home/Projects";
 import Testimonials from "../components/home/Testimonials";
+import CTA from "../components/CTA";
 
 const HomePage = () => {
   return (
@@ -11,6 +12,7 @@ const HomePage = () => {
       <Services />
       <Projects />
       <Testimonials />
+      <CTA />
     </div>
   );
 };
