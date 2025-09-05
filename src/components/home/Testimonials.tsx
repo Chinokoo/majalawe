@@ -3,7 +3,7 @@ import { testimonials } from "../../lib/constants";
 const Testimonials = () => {
   return (
     <div className="flex flex-col justify-center items-center my-15 w-full h-min">
-      <h2 className="bg-gold-color m-5 md:my-10 px-8 py-2 font-bold text-white-color text-3xl sm:text-4xl md:text-5xl lg:text-6xl text-center">
+      <h2 className="bg-gold-color m-5 md:my-10 px-8 py-2 font-bold text-white-color text-3xl sm:text-4xl md:text-5xl lg:text-5xl text-center uppercase">
         What People are Saying about Us
       </h2>
       {/* testimonials */}

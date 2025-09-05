@@ -65,6 +65,7 @@ const NavBar = () => {
 
           {/* contact */}
           <div className="flex items-center gap-5 pr-2">
+            {/* todo: fix email */}
             <a href="mailto:K4x3i@example.com">
               <img
                 src="/navbar/email.webp"

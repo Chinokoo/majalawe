@@ -56,4 +56,50 @@ const testimonials: Testimonial[] = [
     // , and a genuine commitment to delivering quality
   },
 ];
-export { servicesHome, testimonials };
+
+interface Value {
+  id: number;
+  title: string;
+  description: string;
+  image: string;
+}
+
+const values: Value[] = [
+  {
+    id: 1,
+    title: "Trasparency",
+    description:
+      "No hidden Costs, No vague answers Just Clear honest updates start to finish.",
+    image: "/about/transparency.png",
+  },
+  {
+    id: 2,
+    title: "Precision",
+    description:
+      "From Foundation to Roofing, Every Step is Excecuted with Care and Accuracy.",
+    image: "/about/precision.png",
+  },
+  {
+    id: 3,
+    title: "Eco-friendly",
+    description:
+      "No wasteful methods. Just sustainable building that protects our environment brick by brick.",
+    image: "/about/eco_friendly.png",
+  },
+  {
+    id: 4,
+    title: "On Time, Every Time",
+    description:
+      "When we commit to a timeline, we make sure we stick to it, no matter what.",
+    image: "/about/time.png",
+  },
+  {
+    id: 5,
+    title: "Smart Building",
+    description:
+      "No cut corners. No overpriced plans. Just high-quality work that fits your budget.",
+    image: "/about/smart-house.png",
+  },
+];
+
+export { servicesHome, testimonials, values };
