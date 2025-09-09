@@ -1,4 +1,3 @@
-import React from "react";
 import { values } from "../../lib/constants";
 
 const Values = () => {

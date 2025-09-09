@@ -1,4 +1,3 @@
-import React from "react";
 import CTA from "../components/CTA";
 import ServiceHeader from "../components/services/ServiceHeader";
 import BuildingServices from "../components/services/BuildingServices";

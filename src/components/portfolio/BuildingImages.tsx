@@ -1,5 +1,3 @@
-import React from "react";
-
 const BuildingImages = () => {
   return (
     <div className="mt-5">

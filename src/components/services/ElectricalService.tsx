@@ -1,5 +1,3 @@
-import React from "react";
-
 const ElectricalService = () => {
   return (
     <div className="p-6 bg-gold-color text-white-color">

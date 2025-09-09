@@ -1,5 +1,3 @@
-import React from "react";
-
 const ServiceHeader = () => {
   return (
     <div className="flex md:flex-row flex-col bg-[#5B4807] p-5 gap-5 text-white-color">

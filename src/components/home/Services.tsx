@@ -1,4 +1,3 @@
-import React from "react";
 import { servicesHome } from "../../lib/constants";
 import { Link } from "react-router-dom";
 

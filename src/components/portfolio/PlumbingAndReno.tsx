@@ -1,5 +1,3 @@
-import React from "react";
-
 const PlumbingAndReno = () => {
   return (
     <div className="bg-black-color">

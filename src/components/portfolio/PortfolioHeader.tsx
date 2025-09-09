@@ -1,5 +1,3 @@
-import React from "react";
-
 const PortfolioHeader = () => {
   return (
     <div className="bg-black-color text-white-color pt-10 flex flex-col justify-center items-center">

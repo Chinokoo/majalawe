@@ -1,5 +1,3 @@
-import React from "react";
-
 const Mission = () => {
   return (
     <div className="flex md:flex-row flex-col-reverse justify-between items-center bg-light-gold-color p-8 w-full">

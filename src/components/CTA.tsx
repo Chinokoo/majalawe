@@ -1,5 +1,3 @@
-import React from "react";
-
 const CTA = () => {
   return (
     <div className="flex md:flex-row flex-col bg-light-gold-color p-5 w-full text-white-color">
