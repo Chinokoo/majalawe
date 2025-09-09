@@ -66,14 +66,14 @@ const NavBar = () => {
           {/* contact */}
           <div className="flex items-center gap-5 pr-2">
             {/* todo: fix email */}
-            <a href="mailto:K4x3i@example.com">
+            <a href="mailto:georgechinoko@gmail.com">
               <img
                 src="/navbar/email.webp"
                 alt="email"
                 className="size-5 md:size-6 lg:size-7 hover:scale-110"
               />
             </a>
-            <a href="https://wa.me:+27787006169">
+            <a href="https://wa.me//+27787006169">
               <img
                 src="/navbar/whatsapp.webp"
                 alt="email"

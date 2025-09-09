@@ -3,7 +3,7 @@ import React from "react";
 const BuildingImages = () => {
   return (
     <div className="mt-5">
-      <h1 className="mb-10 font-bold text-black sm:text-lg md:text-2xl text-3xl lg:text-3xl uppercase text-center">
+      <h1 className="mb-10 font-bold text-black py-5 sm:text-lg md:text-2xl text-3xl lg:text-3xl uppercase text-center">
         Construction
       </h1>
       {/* four houses */}

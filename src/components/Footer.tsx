@@ -3,7 +3,7 @@ import { Link } from "react-router-dom";
 
 const Footer = () => {
   return (
-    <div className="flex justify-between gap-5 bg-black-color sm:px-2 py-10 text-white-color">
+    <div className="flex flex-col sm:flex-row justify-between gap-5 bg-black-color px-1 py-10 text-white-color">
       {/* image */}
       <div className="hidden md:block w-32">
         <img src="/navbar/logo.webp" alt="logo" className="object-cover" />
@@ -35,7 +35,7 @@ const Footer = () => {
           Email
         </a>
         <a
-          href="https://wa.me:+27787006169"
+          href="https://wa.me//+27787006169"
           className="hover:text-gold-color uppercase"
         >
           Whatsapp
@@ -48,6 +48,7 @@ const Footer = () => {
       <div className="flex flex-col gap-5">
         <h2 className="font-bold">CopyRight</h2>
         <p>© Majalawe builders 2025</p>
+        tel: +27787006169
       </div>
 
       <div className="hidden md:block w-32">

@@ -14,14 +14,14 @@ const CTA = () => {
         </p>
         {/* contact */}
         <div className="flex items-center gap-5 mb-5 px-8 pr-2">
-          <a href="mailto:K4x3i@example.com">
+          <a href="mailto:georgechinoko@gmail.com">
             <img
               src="/navbar/email.webp"
               alt="email"
               className="size-7 md:size-8 lg:size-9 hover:scale-110"
             />
           </a>
-          <a href="https://wa.me:+27787006169">
+          <a href="https://wa.me/+27787006169">
             <img
               src="/navbar/whatsapp.webp"
               alt="email"
